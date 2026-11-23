@@ -1,0 +1,13 @@
+{
+  "name": "job-offers-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crawler Playwright piloté par la base de sources du Collecteur d'offres d'emploi (Laravel).",
+  "main": "index.js",
+  "scripts": {
+    "crawl": "node index.js"
+  },
+  "dependencies": {
+    "playwright": "1.57.0"
+  }
+}
